@@ -78,9 +78,7 @@ Una aplicación para el iPhone debería incluir una imagen lanzamiento en orient
 - Portait: **480x800px**
 - Landscape: unsupported
 
-### Notes
+### Notas
 
 * La pantalla de bienvenida se representa con una imagen de 16-bit.
-  
-  * Un efecto secundario conocido se bandas en las imágenes de gradiente.
   * Se recomienda el uso de un fondo de color sólido para evitar el efecto de banding.
