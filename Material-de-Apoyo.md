@@ -83,6 +83,8 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [NPTEL](http://nptel.ac.in/courses.php?disciplineId=106)
 * [Udacity](https://www.udacity.com/)
 * [Shapping Up With AngularJS](https://www.codeschool.com/courses/shaping-up-with-angular-js)
+* [Khanacademy](www.khanacademy.com) **¡NUEVO!**
+* [Platzi](https://platzi.com/cursos/programacion-basica/) **¡NUEVO!**
 
 #### Node.JS
 ##### Libros o E-books, Artículos de Interes
@@ -145,3 +147,10 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Home Improving the User Experience](https://www.usability.gov/)
 * [Materialize: Aprende sobre Material Design y nuestro Equipo De Desarrollo](http://materializecss.com/about.html) 
 
+
+### Apps de interes y/o Repaso **¡NUEVO!**
+* [Repasar HTML](https://play.google.com/store/apps/details?id=com.sololearn.htmltrial&hl=es)
+* [Repasar CSS](https://play.google.com/store/apps/details?id=com.sololearn.csstrial&hl=es)
+* [Repasar JavaScript](https://play.google.com/store/apps/details?id=com.sololearn.javascript&hl=es) 
+* [Cliente GutHub](https://play.google.com/store/apps/details?id=jp.forkhub&hl=es) 
+* [Mejorar Skills de programación](https://play.google.com/store/apps/details?id=com.enki.insights&hl=es)
