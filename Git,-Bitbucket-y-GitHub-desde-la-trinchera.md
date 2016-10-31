@@ -166,7 +166,7 @@ Trabajando con Servidores Remotos en GIT generalmente se hace con acceso Secure 
 * Protocolo Git Similar al protocolo SSH; pero sin ningún tipo de autentificación, es un daemon especial, que escucha por un puerto dedicado (9418)
 * Protocolo HTTP/S Basta con situar el repositorio Git bajo la raiz de los documentos HTTP y preparar el enganche (hook) 'post-update' adecuado.
 
-#### Creando Keys SSH para servidores Remotos (I)
+#### Creando Keys SSH para servidores Remotos
 
 ```shell
 # Comprobar si hay un directorio llamado ".ssh" en su directorio de usuario
@@ -181,7 +181,7 @@ cp id_rsa* key_backup
 # Despues de copiado lo borramos para generarlo
 rm id_rsa*
 ``` 
-#### Creando Keys SSH para servidores Remotos (II)
+#### Creando Keys SSH para servidores Remotos
 ```shell
 # Creando una nueva key con encriptación RSA
 ssh-keygen -t rsa -C "your_email@youremail.com"
@@ -204,7 +204,7 @@ pbcopy < ~/.ssh/id_rsa.pub
 
 ## Branching
 
-### Ramificaciones (Branching) en GIT (I)
+### Ramificaciones (Branching) en GIT
 Que significa? Cuando se ha tomado la rama principal de desarrollo (master) y a partir de ahí has continuado trabajando sin seguir y alterar la rama principal de desarrollo.
 
 ![branching](https://backlogtool.com/git-guide/en/img/post/stepup/capture_stepup1_1_1.png)
