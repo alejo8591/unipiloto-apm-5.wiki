@@ -9,12 +9,12 @@ En este espacio se colocará información, artículos, cursos, e-books y materia
 * [Guía Completa de CSS3](http://bit.ly/1Fh7aY3)
 
 ### Git
-* [Git Immersion en Español; comandos y características de este sistema de control de versiones](http://bit.ly/1FSulER)
+* [Git Immersion en Español; comandos y características de este sistema de control de versiones](http://bit.ly/2hnUVCM) **- Actualizado -**
 * [Guía Simple de Git](http://rogerdudler.github.io/git-guide/)
 * [Gitmagic](http://stanford.io/1OcBDoW)
 * [Pro Git - Guia Oficial de Git](http://bit.ly/1ypZ7Fc)
 * [A Visual Git Reference](http://bit.ly/1CLNNOZ)
-* [Git From The Bottom Up](http://ftp.newartisans.com/pub/git.from.bottom.up.pdf)
+* [Git From The Bottom Up](http://bit.ly/2hfI56N) **- Actualizado -**
 * [Git Pocket Guide](http://chimera.labs.oreilly.com/books/1230000000561/index.html)
 * [Git Reference](http://www.gitref.org)
 
@@ -28,6 +28,7 @@ En este espacio se colocará información, artículos, cursos, e-books y materia
 * [Adaptive Web Design] (http://adaptivewebdesign.info/1st-edition/)
 
 ### JavaScript
+* [Understanding ECMAScript 6](https://leanpub.com/understandinges6/read) **¡NUEVO!**
 * [Jardín de JavaScript - Conceptos básicos y necesarios](http://bit.ly/1IK0H8u)
 * [Introducción a JavaScript - Conceptos básicos](http://bit.ly/1IbLidM)
 * [Introducción a AJAX](http://bit.ly/1OcCMwI)
@@ -61,7 +62,7 @@ En este espacio se colocará información, artículos, cursos, e-books y materia
 * [Un editor de expresiones regulares javascript](http://scriptular.com/)
 
 ##### JavaScript: Guias de Estilo
-* [Google JavaScript Style Guide](http://bit.ly/1au9893)
+* [Google JavaScript Style Guide](http://bit.ly/2glZdKK) **- Actualizado -**
 * [Mozilla Developer Network's JavaScript Guide](http://mzl.la/1yq4JPW)
 
 ##### JavaScript: jQuery
@@ -80,11 +81,11 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [edX](https://www.edx.org/)
 * [FutureLearn](https://www.futurelearn.com/)
 * [MIT OCW](http://ocw.mit.edu/OcwWeb/web/home/home/index.htm)
-* [NPTEL](http://nptel.ac.in/courses.php?disciplineId=106)
+* [NPTEL: Debe seleccionar el filtro: _"Computer Science and Engineering"_](http://nptel.ac.in/course.php) **- Actualizado -**
 * [Udacity](https://www.udacity.com/)
 * [Shapping Up With AngularJS](https://www.codeschool.com/courses/shaping-up-with-angular-js)
-* [Khanacademy](www.khanacademy.com) **¡NUEVO!**
-* [Platzi](https://platzi.com/cursos/programacion-basica/) **¡NUEVO!**
+* [Khanacademy](www.khanacademy.com)
+* [Platzi](https://platzi.com/cursos/programacion-basica/)
 
 #### Node.JS
 ##### Libros o E-books, Artículos de Interes
@@ -96,7 +97,7 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Node.JS y NPM por Genbetadev.com](http://ow.ly/MqRqC)
 * [Introducción a la programación asíncrona con Node.JS por Genbetadev.com](http://ow.ly/MqRkq)
 * [¿Node.js y JavaScript para hacer juegos?](http://ow.ly/MqRzz)
-* [JavaScript and Node Fundamentals](https://leanpub.com/jsfun/read)
+* [JavaScript and Node Fundamentals](http://bit.ly/2h6Nejx) **- Actualizado -**
 * [Mixu's Node Book](http://book.mixu.net/node/)
 
 ##### Videos o Canales de Videos
@@ -111,7 +112,7 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Learn Regex The Hard Way - Zed. A. Shaw](http://bit.ly/1FP4oJf)
 * [The Bastards Book of Regular Expressions: Finding Patterns in Everyday Text  - Dan Nguyen](http://bit.ly/1CLS70A)
 * [The 30 Minute Regex Tutorial - Jim Hollenhorst](http://bit.ly/1yq2PyN)
-* [Regular Expression: Match Unicode Block Range](http://kourge.net/projects/regexp-%20unicode-block)
+* [Regular Expression: Match Unicode Block Range](http://bit.ly/2huIy3Q) **- Actualizado -**
 * [Regular Expression tools](http://www.regexper.com/)
 
 #### Web Performance
@@ -148,9 +149,18 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Materialize: Aprende sobre Material Design y nuestro Equipo De Desarrollo](http://materializecss.com/about.html) 
 
 
-### Apps de interes y/o Repaso **¡NUEVO!**
+### Apps de interes y/o Repaso
 * [Repasar HTML](https://play.google.com/store/apps/details?id=com.sololearn.htmltrial&hl=es)
 * [Repasar CSS](https://play.google.com/store/apps/details?id=com.sololearn.csstrial&hl=es)
 * [Repasar JavaScript](https://play.google.com/store/apps/details?id=com.sololearn.javascript&hl=es) 
 * [Cliente GutHub](https://play.google.com/store/apps/details?id=jp.forkhub&hl=es) 
 * [Mejorar Skills de programación](https://play.google.com/store/apps/details?id=com.enki.insights&hl=es)
+
+### Ágilismo **¡NUEVO!**
+* [Diseño Ágil con TDD](http://www.carlosble.com/downloads/disenoAgilConTdd_ebook.pdf)
+* [Scrum & Extreme Programming (para programadores)](http://bit.ly/2h6PEPf)
+* [Metodologías Ágiles para el Desarrollo de Software](http://www.desarrolloweb.com/manuales/metodologias-agil-desarrollo-software.html)
+
+#### Varios **¡NUEVO!**
+* [devdocs.io: Documentación de multiples lenguajes, tecnologías y/o herramientas](http://devdocs.io/)
+* [The Problem with Native JavaScript APIs](http://chimera.labs.oreilly.com/books/1234000001655/index.html)
