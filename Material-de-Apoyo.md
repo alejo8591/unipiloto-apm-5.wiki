@@ -161,6 +161,6 @@ Plataformas de aprendizaje, algunas habladas en clase por ustedes:
 * [Scrum & Extreme Programming (para programadores)](http://bit.ly/2h6PEPf)
 * [Metodologías Ágiles para el Desarrollo de Software](http://www.desarrolloweb.com/manuales/metodologias-agil-desarrollo-software.html)
 
-#### Varios **¡NUEVO!**
+### Varios **¡NUEVO!**
 * [devdocs.io: Documentación de multiples lenguajes, tecnologías y/o herramientas](http://devdocs.io/)
 * [The Problem with Native JavaScript APIs](http://chimera.labs.oreilly.com/books/1234000001655/index.html)
